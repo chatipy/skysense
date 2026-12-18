@@ -1,0 +1,6 @@
+{
+  "name": "SkySense",
+  "description": "Smart Weather App with AI outfit suggestions, commute alerts, and farm conditions.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}

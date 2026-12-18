@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SkySense</string>
+    <string name="title_activity_main">SkySense</string>
+    <string name="package_name">com.bdvets.weather</string>
+    <string name="custom_url_scheme">com.bdvets.weather</string>
+</resources>
